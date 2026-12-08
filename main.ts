@@ -8,3 +8,4 @@ const PITCH =
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", PITCH, "utf8");
 chmodSync("/output/entry.txt", 0o644);
+// LEFTONREAD: spite as a store of value.
